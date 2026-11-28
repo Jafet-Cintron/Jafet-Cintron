@@ -2,7 +2,7 @@
 
 Computer Engineering student at **Inter American University of Puerto Rico** (Bayamón Campus), graduating May 2028.
 
-I'm focused on **cybersecurity**, especially **power grid and industrial control system (ICS) security**, and on applying **machine learning** to security problems.
+I'm focused on **cybersecurity** and **software engineering**, with a growing interest in power grid security and machine learning.
 
 ### Tech
 
